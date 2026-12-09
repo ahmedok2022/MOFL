@@ -1,6 +1,6 @@
 ! Title: Ahmed's Ultimate Filter List
 ! Description: Comprehensive ad, tracker, malware, phishing & annoyance protection
-! Last updated: 2026-12-08 14:42:54 UTC
+! Last updated: 2026-12-09 17:05:51 UTC
 ! Expires: 1 day
 
 ! Total rules: 5238 (5177 from 14 sources + 61 custom)
